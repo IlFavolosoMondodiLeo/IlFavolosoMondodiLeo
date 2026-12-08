@@ -1,17 +1,27 @@
-# 👋 Hi, I'm Leonardo Pumo!
+
+# 👋 Leonardo Pumo
 
 ### 💻 IT Technician · 🛠️ Maker · 🤖 Robotics Enthusiast · ✍️ Tech Blogger
 
-\<p align="center">
-&#x20; \<a href="#-english-version">🇬🇧 English\</a> \&nbsp;|\&nbsp;
-&#x20; \<a href="#-versione-italiana">🇮🇹 Italiano\</a>
-\</p>
+<p align="center">
+  <a href="#english-version">🇬🇧 ENGLISH</a>
+  &nbsp; ◆ &nbsp;
+  <a href="#versione-italiana">🇮🇹 ITALIANO</a>
+</p>
+
+<p align="center">
+  <a href="https://ilfavolosomondodileo.wordpress.com/">
+    <img src="https://img.shields.io/badge/🌐_MY_TECH_BLOG-IL_FAVOLOSO_MONDO_DI_LEO-1E1E1E?style=for-the-badge" alt="My technology blog">
+  </a>
+</p>
 
 ---
 
-## 🇬🇧 English Version
+<a id="english-version"></a>
 
-### 🚀 About Me
+# 🇬🇧 ENGLISH VERSION
+
+## 🚀 About Me
 
 Welcome to my GitHub profile!
 
@@ -21,42 +31,38 @@ I enjoy exploring new technologies, developing software and hardware solutions, 
 
 My goal is to turn ideas into practical projects and share knowledge, experiences and discoveries with the technology community.
 
-### 🌐 My Blog — Il Favoloso Mondo di Leo
+## 🌐 My Blog
 
-\<p align="center">
-&#x20; \<a href="[https://ilfavolosomondodileo.wordpress.com/](https://ilfavolosomondodileo.wordpress.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/VISIT_MY_BLOG-Il_Favoloso_Mondo_di_Leo-1E1E1E?style=for-the-badge&logo=wordpress&logoColor=white](https://img.shields.io/badge/VISIT_MY_BLOG-Il_Favoloso_Mondo_di_Leo-1E1E1E?style=for-the-badge\&logo=wordpress\&logoColor=white)" alt="Visit my blog">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ilfavolosomondodileo.wordpress.com/">
+    <img src="https://img.shields.io/badge/VISIT_MY_BLOG-Il_Favoloso_Mondo_di_Leo-1E1E1E?style=for-the-badge&logo=wordpress&logoColor=white" alt="Visit my blog">
+  </a>
+</p>
 
-I'm the founder and editorial manager of [**Il Favoloso Mondo di Leo**](https://ilfavolosomondodileo.wordpress.com/), an independent technology blog where I share tutorials, technical guides, experiments and practical projects.
+I'm the founder and editorial manager of **[Il Favoloso Mondo di Leo](https://ilfavolosomondodileo.wordpress.com/)**, an independent technology blog dedicated to sharing technical guides, tutorials, experiments and practical projects.
 
-The blog covers several areas of technology, including:
+The blog covers several areas of technology:
 
 - 💻 Computer science and operating systems
 - ⚡ Electronics and microcontrollers
 - 🐍 Programming and software development
 - 🤖 Robotics and automation
 - 🔐 Cybersecurity and digital privacy
-- 🌐 Hardware, networking and IT
+- 🌐 Hardware and networking
 - 🎮 Video games and digital experimentation
 
-I believe technology should be explored, understood and shared.
+## 🛠️ Technologies & Interests
 
-### 🛠️ Technologies & Interests
-
-Here are some of the technologies and fields I work with and enjoy exploring:
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++">
-&#x20; \<img src="[https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)" alt="Windows">
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux">
-&#x20; \<img src="[https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge\&logo=raspberrypi\&logoColor=white)" alt="Raspberry Pi">
-&#x20; \<img src="[https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge\&logo=espressif\&logoColor=white)" alt="ESP32">
-&#x20; \<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" alt="Arduino">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</p>
 
 My main areas of interest include:
 
@@ -66,15 +72,15 @@ My main areas of interest include:
 - **Robotics:** open-source hardware, software and autonomous systems.
 - **IT & Networking:** computer hardware, operating systems and network technologies.
 
-### 🔬 Projects & Experiments
+## 🔬 Projects & Experiments
 
 This GitHub profile is where I collect and share my personal projects, software utilities, experiments and technical resources.
 
 You'll find source code, documentation, practical examples and projects developed through continuous learning and experimentation.
 
-I enjoy building things, solving technical problems and exploring possibilities offered by open-source technologies.
+I enjoy building things, solving technical problems and exploring the possibilities offered by open-source technologies.
 
-### 🤝 Collaboration & Opportunities
+## 🤝 Collaboration & Opportunities
 
 I'm always interested in connecting with developers, makers, technology enthusiasts and people who enjoy creating innovative things.
 
@@ -88,23 +94,25 @@ I'm open to:
 
 **Have an idea or a project in mind? Let's get in touch!**
 
-\<p align="center">
-&#x20; \<a href="[https://ilfavolosomondodileo.wordpress.com/](https://ilfavolosomondodileo.wordpress.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/CONTACT_ME-Visit_my_blog-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black](https://img.shields.io/badge/CONTACT_ME-Visit_my_blog-8ED1FC?style=for-the-badge\&logo=wordpress\&logoColor=black)" alt="Contact me">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ilfavolosomondodileo.wordpress.com/">
+    <img src="https://img.shields.io/badge/CONTACT_ME-LET'S_COLLABORATE-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Contact me">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Curiosity is the driving force behind innovation.\</b>
-\</p>
+<p align="center">
+  <b>💡 Curiosity is the driving force behind innovation.</b>
+</p>
 
 ---
 
-## 🇮🇹 Versione italiana
+<a id="versione-italiana"></a>
 
-### 🚀 Chi sono
+# 🇮🇹 VERSIONE ITALIANA
+
+## 🚀 Chi sono
 
 Benvenuto nel mio profilo GitHub!
 
@@ -114,15 +122,15 @@ Mi piace esplorare nuove tecnologie, sviluppare soluzioni software e hardware, c
 
 Il mio obiettivo è trasformare le idee in progetti concreti e condividere conoscenze, esperienze e scoperte con la community tecnologica.
 
-### 🌐 Il mio blog — Il Favoloso Mondo di Leo
+## 🌐 Il mio blog
 
-\<p align="center">
-&#x20; \<a href="[https://ilfavolosomondodileo.wordpress.com/](https://ilfavolosomondodileo.wordpress.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/VISITA_IL_MIO_BLOG-Il_Favoloso_Mondo_di_Leo-1E1E1E?style=for-the-badge&logo=wordpress&logoColor=white](https://img.shields.io/badge/VISITA_IL_MIO_BLOG-Il_Favoloso_Mondo_di_Leo-1E1E1E?style=for-the-badge\&logo=wordpress\&logoColor=white)" alt="Visita il mio blog">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ilfavolosomondodileo.wordpress.com/">
+    <img src="https://img.shields.io/badge/VISITA_IL_MIO_BLOG-Il_Favoloso_Mondo_di_Leo-1E1E1E?style=for-the-badge&logo=wordpress&logoColor=white" alt="Visita il mio blog">
+  </a>
+</p>
 
-Sono il fondatore e responsabile editoriale di [**Il Favoloso Mondo di Leo**](https://ilfavolosomondodileo.wordpress.com/), un blog indipendente dedicato alla tecnologia, dove pubblico guide tecniche, tutorial, esperimenti e progetti pratici.
+Sono il fondatore e responsabile editoriale di **[Il Favoloso Mondo di Leo](https://ilfavolosomondodileo.wordpress.com/)**, un blog indipendente dedicato alla tecnologia, dove condivido guide tecniche, tutorial, esperimenti e progetti pratici.
 
 Il blog affronta diversi argomenti:
 
@@ -131,25 +139,21 @@ Il blog affronta diversi argomenti:
 - 🐍 Programmazione e sviluppo software
 - 🤖 Robotica e automazione
 - 🔐 Sicurezza informatica e privacy digitale
-- 🌐 Hardware, networking e tecnologia
+- 🌐 Hardware e networking
 - 🎮 Videogiochi e sperimentazione digitale
 
-Credo che la tecnologia debba essere esplorata, compresa e condivisa.
+## 🛠️ Tecnologie e interessi
 
-### 🛠️ Tecnologie e interessi
-
-Queste sono alcune delle tecnologie e degli ambiti con cui lavoro e che amo approfondire:
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++">
-&#x20; \<img src="[https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)" alt="Windows">
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux">
-&#x20; \<img src="[https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge\&logo=raspberrypi\&logoColor=white)" alt="Raspberry Pi">
-&#x20; \<img src="[https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge\&logo=espressif\&logoColor=white)" alt="ESP32">
-&#x20; \<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" alt="Arduino">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</p>
 
 I miei principali ambiti di interesse:
 
@@ -159,7 +163,7 @@ I miei principali ambiti di interesse:
 - **Robotica:** hardware e software open source e sistemi autonomi.
 - **Informatica e networking:** hardware, sistemi operativi e tecnologie di rete.
 
-### 🔬 Progetti e sperimentazione
+## 🔬 Progetti e sperimentazione
 
 Questo profilo GitHub raccoglie i miei progetti personali, le utility software, gli esperimenti e le risorse tecniche che realizzo.
 
@@ -167,7 +171,7 @@ Qui troverai codice sorgente, documentazione, esempi pratici e progetti sviluppa
 
 Mi piace costruire, risolvere problemi tecnici ed esplorare le possibilità offerte dalle tecnologie open source.
 
-### 🤝 Collaborazioni e opportunità
+## 🤝 Collaborazioni e opportunità
 
 Sono sempre interessato a conoscere sviluppatori, maker, appassionati di tecnologia e persone che amano realizzare progetti innovativi.
 
@@ -181,18 +185,20 @@ Sono aperto a:
 
 **Hai un'idea o un progetto interessante? Parliamone!**
 
-\<p align="center">
-&#x20; \<a href="[https://ilfavolosomondodileo.wordpress.com/](https://ilfavolosomondodileo.wordpress.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/CONTATTAMI-Visita_il_mio_blog-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black](https://img.shields.io/badge/CONTATTAMI-Visita_il_mio_blog-8ED1FC?style=for-the-badge\&logo=wordpress\&logoColor=black)" alt="Contattami">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ilfavolosomondodileo.wordpress.com/">
+    <img src="https://img.shields.io/badge/CONTATTAMI-COLLABORIAMO-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Contattami">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 La curiosità è il motore dell'innovazione.\</b>
-\</p>
+<p align="center">
+  <b>💡 La curiosità è il motore dell'innovazione.</b>
+</p>
 
 ---
 
-\<p align="center">   \<sub>© Leonardo Pumo · Il Favoloso Mondo di Leo\</sub> \</p>
+<p align="center">
+  <sub>© Leonardo Pumo · Il Favoloso Mondo di Leo</sub>
+</p>
