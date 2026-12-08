@@ -11,7 +11,11 @@
 
 <p align="center">
   <a href="https://ilfavolosomondodileo.wordpress.com/">
-    <img src="https://img.shields.io/badge/🌐_MY_TECH_BLOG-IL_FAVOLOSO_MONDO_DI_LEO-1E1E1E?style=for-the-badge" alt="My technology blog">
+    <img src="https://img.shields.io/badge/MY_TECH_BLOG-IL_FAVOLOSO_MONDO_DI_LEO-1E1E1E?style=for-the-badge&logo=wordpress&logoColor=white" alt="My technology blog">
+  </a>
+  &nbsp;
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/MY_CODE-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
@@ -25,13 +29,13 @@
 
 Welcome to my GitHub profile!
 
-I'm Leonardo Pumo, an IT technician with over 15 years of experience in the IT field and a strong passion for technology, electronics, programming and innovation.
+I'm Leonardo Pumo, an IT technician with over **18 years of hands-on experience** in the IT field and a strong passion for technology, electronics, programming and innovation.
 
 I enjoy exploring new technologies, developing software and hardware solutions, building electronic devices and experimenting with robotics.
 
-My goal is to turn ideas into practical projects and share knowledge, experiences and discoveries with the technology community.
+My goal is to turn ideas into practical projects and share my work with the technology community.
 
-## 🌐 My Blog
+## 🌐 My Blog — Il Favoloso Mondo di Leo
 
 <p align="center">
   <a href="https://ilfavolosomondodileo.wordpress.com/">
@@ -39,7 +43,7 @@ My goal is to turn ideas into practical projects and share knowledge, experience
   </a>
 </p>
 
-I'm the founder and editorial manager of **[Il Favoloso Mondo di Leo](https://ilfavolosomondodileo.wordpress.com/)**, an independent technology blog dedicated to sharing technical guides, tutorials, experiments and practical projects.
+I'm the founder and editorial manager of **[Il Favoloso Mondo di Leo](https://ilfavolosomondodileo.wordpress.com/)**, an independent technology blog where I publish articles, tutorials, technical guides, in-depth explanations and practical examples.
 
 The blog covers several areas of technology:
 
@@ -50,6 +54,23 @@ The blog covers several areas of technology:
 - 🔐 Cybersecurity and digital privacy
 - 🌐 Hardware and networking
 - 🎮 Video games and digital experimentation
+
+The blog is dedicated to sharing knowledge, explaining technologies and documenting ideas and experiments.
+
+## 💻 My GitHub — Code & Projects
+
+This GitHub profile is dedicated to my software and hardware projects.
+
+Here I publish and organize:
+
+- Source code and software utilities.
+- Personal programming projects.
+- ESP32 and Raspberry Pi projects.
+- Electronics and robotics experiments.
+- Scripts, tools and technical resources.
+- Project documentation and development files.
+
+The blog and GitHub have different purposes: the blog is where I write and share technical content, while GitHub is where I make code and project files available.
 
 ## 🛠️ Technologies & Interests
 
@@ -66,23 +87,15 @@ The blog covers several areas of technology:
 
 My main areas of interest include:
 
-- **Embedded Systems:** ESP32, Raspberry Pi and microcontroller-based projects.
+- **IT & Technical Support:** computer hardware, operating systems, troubleshooting and networking.
 - **Programming:** Python, C/C++ and Windows Batch scripting.
+- **Embedded Systems:** ESP32, Raspberry Pi and microcontrollers.
 - **Electronics:** circuits, sensors, hardware prototyping and automation.
-- **Robotics:** open-source hardware, software and autonomous systems.
-- **IT & Networking:** computer hardware, operating systems and network technologies.
-
-## 🔬 Projects & Experiments
-
-This GitHub profile is where I collect and share my personal projects, software utilities, experiments and technical resources.
-
-You'll find source code, documentation, practical examples and projects developed through continuous learning and experimentation.
-
-I enjoy building things, solving technical problems and exploring the possibilities offered by open-source technologies.
+- **Robotics:** hardware, software and open-source projects.
 
 ## 🤝 Collaboration & Opportunities
 
-I'm always interested in connecting with developers, makers, technology enthusiasts and people who enjoy creating innovative things.
+I'm interested in connecting with developers, makers, technology enthusiasts and people who enjoy creating innovative things.
 
 I'm open to:
 
@@ -95,8 +108,8 @@ I'm open to:
 **Have an idea or a project in mind? Let's get in touch!**
 
 <p align="center">
-  <a href="https://ilfavolosomondodileo.wordpress.com/">
-    <img src="https://img.shields.io/badge/CONTACT_ME-LET'S_COLLABORATE-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Contact me">
+  <a href="https://ilfavolosomondodileo.wordpress.com/contattami/">
+    <img src="https://img.shields.io/badge/CONTACT_ME-LET'S_TALK-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Contact me">
   </a>
 </p>
 
@@ -116,13 +129,13 @@ I'm open to:
 
 Benvenuto nel mio profilo GitHub!
 
-Sono Leonardo Pumo, un tecnico informatico con oltre 15 anni di esperienza nel settore IT e una grande passione per la tecnologia, l'elettronica, la programmazione e l'innovazione.
+Sono Leonardo Pumo, un tecnico informatico con oltre **18 anni di esperienza sul campo** e una grande passione per la tecnologia, l'elettronica, la programmazione e l'innovazione.
 
 Mi piace esplorare nuove tecnologie, sviluppare soluzioni software e hardware, costruire dispositivi elettronici e sperimentare nel campo della robotica.
 
-Il mio obiettivo è trasformare le idee in progetti concreti e condividere conoscenze, esperienze e scoperte con la community tecnologica.
+Il mio obiettivo è trasformare le idee in progetti concreti e condividere il mio lavoro con la community tecnologica.
 
-## 🌐 Il mio blog
+## 🌐 Il mio blog — Il Favoloso Mondo di Leo
 
 <p align="center">
   <a href="https://ilfavolosomondodileo.wordpress.com/">
@@ -130,7 +143,7 @@ Il mio obiettivo è trasformare le idee in progetti concreti e condividere conos
   </a>
 </p>
 
-Sono il fondatore e responsabile editoriale di **[Il Favoloso Mondo di Leo](https://ilfavolosomondodileo.wordpress.com/)**, un blog indipendente dedicato alla tecnologia, dove condivido guide tecniche, tutorial, esperimenti e progetti pratici.
+Sono il fondatore e responsabile editoriale di **[Il Favoloso Mondo di Leo](https://ilfavolosomondodileo.wordpress.com/)**, un blog indipendente dedicato alla tecnologia, dove pubblico articoli, tutorial, guide tecniche, approfondimenti ed esempi pratici.
 
 Il blog affronta diversi argomenti:
 
@@ -141,6 +154,23 @@ Il blog affronta diversi argomenti:
 - 🔐 Sicurezza informatica e privacy digitale
 - 🌐 Hardware e networking
 - 🎮 Videogiochi e sperimentazione digitale
+
+Il blog è uno spazio dedicato alla divulgazione, alla condivisione delle conoscenze e alla documentazione di idee ed esperimenti.
+
+## 💻 Il mio GitHub — Codice e progetti
+
+Questo profilo GitHub è dedicato ai miei progetti software e hardware.
+
+Qui pubblico e organizzo:
+
+- Codice sorgente e utility software.
+- Progetti personali di programmazione.
+- Progetti basati su ESP32 e Raspberry Pi.
+- Esperimenti di elettronica e robotica.
+- Script, strumenti e risorse tecniche.
+- Documentazione e file di sviluppo dei progetti.
+
+Il blog e GitHub hanno funzioni distinte: il blog è lo spazio in cui scrivo e condivido contenuti tecnici, mentre GitHub è lo spazio in cui pubblico e organizzo il codice e i file dei miei progetti.
 
 ## 🛠️ Tecnologie e interessi
 
@@ -157,23 +187,15 @@ Il blog affronta diversi argomenti:
 
 I miei principali ambiti di interesse:
 
-- **Sistemi embedded:** ESP32, Raspberry Pi e progetti basati su microcontrollori.
+- **Informatica e assistenza tecnica:** hardware, sistemi operativi, risoluzione dei problemi e networking.
 - **Programmazione:** Python, C/C++ e scripting Windows Batch.
+- **Sistemi embedded:** ESP32, Raspberry Pi e microcontrollori.
 - **Elettronica:** circuiti, sensori, prototipazione hardware e automazione.
-- **Robotica:** hardware e software open source e sistemi autonomi.
-- **Informatica e networking:** hardware, sistemi operativi e tecnologie di rete.
-
-## 🔬 Progetti e sperimentazione
-
-Questo profilo GitHub raccoglie i miei progetti personali, le utility software, gli esperimenti e le risorse tecniche che realizzo.
-
-Qui troverai codice sorgente, documentazione, esempi pratici e progetti sviluppati attraverso la sperimentazione e l'apprendimento continuo.
-
-Mi piace costruire, risolvere problemi tecnici ed esplorare le possibilità offerte dalle tecnologie open source.
+- **Robotica:** hardware, software e progetti open source.
 
 ## 🤝 Collaborazioni e opportunità
 
-Sono sempre interessato a conoscere sviluppatori, maker, appassionati di tecnologia e persone che amano realizzare progetti innovativi.
+Sono interessato a conoscere sviluppatori, maker, appassionati di tecnologia e persone che amano realizzare progetti innovativi.
 
 Sono aperto a:
 
@@ -186,8 +208,8 @@ Sono aperto a:
 **Hai un'idea o un progetto interessante? Parliamone!**
 
 <p align="center">
-  <a href="https://ilfavolosomondodileo.wordpress.com/">
-    <img src="https://img.shields.io/badge/CONTATTAMI-COLLABORIAMO-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Contattami">
+  <a href="https://ilfavolosomondodileo.wordpress.com/contattami/">
+    <img src="https://img.shields.io/badge/CONTATTAMI-PARLIAMONE-8ED1FC?style=for-the-badge&logo=wordpress&logoColor=black" alt="Contattami">
   </a>
 </p>
 
